@@ -1,0 +1,30 @@
+# PrimeBiome Explained
+
+> Plain-English explainer about PrimeBiome, a skin and gut probiotic gummy sold as a dietary supplement. Independent, supported by affiliate commissions, and not run by the brand or any seller. Facts checked 1 December 2026.
+
+## Key facts
+- One gummy a day, about 30 minutes before a morning or afternoon meal; 30 gummies per bottle.
+- No allergen line on the label; each gummy has 3 g sugar and 45 calories.
+- Bought online from the brand's website.
+- Refunds: within 60 days of delivery, all bottles plus packing slip mailed back at the buyer's cost.
+- We couldn't find any clinical trial on this exact finished product.
+- The 430 mg plant blend doesn't show individual amounts.
+- Label lines (per serving): Bacillus coagulans 500 million CFU; Chicory Root Inulin Part of 430 mg proprietary blend; Babchi Powder Part of 430 mg proprietary blend; Fennel Seed Powder Part of 430 mg proprietary blend; Fenugreek Powder Part of 430 mg proprietary blend; Ginger Root Extract Part of 430 mg proprietary blend; Lemon Balm Leaf Extract Part of 430 mg proprietary blend; Lion's Mane Powder Part of 430 mg proprietary blend; Slippery Elm Bark Powder Part of 430 mg proprietary blend; Dandelion Leaf Powder Part of 430 mg proprietary blend
+- Prices per order page: Two Bottles $79/bottle, total $158 (Shipping is $9.99 on this option), Six Bottles (pay for 3, get 3 free) $49/bottle, total $294 (Ships free, with 3 free guides), Three Bottles (2 + 1 free) $69/bottle, total $207 (Ships free)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://primebiome-en.vercel.app/): overview and product information
+- [Benefits](https://primebiome-en.vercel.app/#benefits)
+- [How It Works](https://primebiome-en.vercel.app/#how-it-works)
+- [Ingredients](https://primebiome-en.vercel.app/#ingredients)
+- [Pricing](https://primebiome-en.vercel.app/#pricing)
+- [FAQ](https://primebiome-en.vercel.app/#faqs)
+- [Sources](https://primebiome-en.vercel.app/#sources): educational resources
+- [Privacy Policy](https://primebiome-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://primebiome-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://primebiome-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://primebiome-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://primebiome-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://primebiome-en.vercel.app/refund-policy/)
